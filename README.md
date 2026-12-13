@@ -223,7 +223,7 @@ AirPen — карманный контроллер на **M5Stack StickS3 K150**
 
 </details>
 
-**Для разработчиков**　[Архитектура и разбор протоколов](https://github.com/timenti/TID-Guard/blob/main/docs/ARCHITECTURE.md) · [Скачать 10 интерактивных схем](https://github.com/timenti/TID-Guard/releases/download/v0.3.0/TID-Architecture.html)
+**Для разработчиков**　[Архитектура и разбор протоколов](https://github.com/timenti/TID-Guard/blob/main/docs/ARCHITECTURE.md) · [Скачать 10 интерактивных схем](https://github.com/timenti/TID-Guard/releases/latest/download/TID-Architecture.html)
 
 [Инструменты MCP](https://github.com/timenti/TID-Guard/blob/main/docs/TOOLS.md) · [Защита и права доступа](https://github.com/timenti/TID-Guard/blob/main/SECURITY.md) · [Сборка для своей KVM](https://github.com/timenti/TID-Guard/blob/main/docs/BUILD.md) · [Платформа Sipeed](https://github.com/sipeed/NanoKVM-Pro)
 
