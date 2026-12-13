@@ -214,6 +214,15 @@ AirPen — карманный контроллер на **M5Stack StickS3 K150**
 
 <sub>Интерфейс дисплея TID с тестовыми данными. Возможности конкретной установки зависят от подключённых модулей.</sub>
 
+<details>
+<summary><strong>Как связаны ChatGPT, дисплей NanoKVM и Windows</strong></summary>
+
+<a href="https://github.com/timenti/TID-Guard/blob/main/docs/TOOLS.md"><img width="1100" src="https://raw.githubusercontent.com/timenti/TID-Guard/main/assets/architecture.svg" alt="Архитектура TID Guard. Агент обращается к MCP через туннель. Браузер и экран устройства работают с Guard. ПК связан с NanoKVM через HDMI и USB."></a>
+
+Через HDMI можно увидеть даже экран загрузки ПК. После входа в Windows подключаются дополнительные мониторы и файловый мост. Доступ к чату с MCP и гостевые права в браузере настраиваются отдельно.
+
+</details>
+
 [Инструменты MCP](https://github.com/timenti/TID-Guard/blob/main/docs/TOOLS.md) · [Защита и права доступа](https://github.com/timenti/TID-Guard/blob/main/SECURITY.md) · [Сборка для своей KVM](https://github.com/timenti/TID-Guard/blob/main/docs/BUILD.md) · [Платформа Sipeed](https://github.com/sipeed/NanoKVM-Pro)
 
 ## Инструменты и инфраструктура
